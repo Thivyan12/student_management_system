@@ -81,20 +81,7 @@ The application allows users to review and modify these attributes before saving
 
 ---
 
-## 4. Application Workflow
-
-The application follows a straightforward student information management process.
-
-1. **Enter Information:** The user enters student details through the Java Swing form.
-2. **Submit Details:** The application processes the submitted information.
-3. **Edit Information:** The user can choose whether any previously entered information needs correction.
-4. **Update Details:** The selected attributes are modified.
-5. **Review Information:** The application displays the updated student information.
-6. **Save Record:** The user provides a filename, and the application stores the finalized information in that file.
-
----
-
-## 5. Technology Stack
+## 4. Technology Stack
 
 ### Programming Language
 
@@ -116,7 +103,7 @@ The application follows a straightforward student information management process
 
 ---
 
-## 6. System Architecture
+## 5. System Architecture
 
 The application uses Java Swing for the graphical interface, Java event listeners to process user interactions, and Java I/O classes to store the finalized student information.
 
@@ -157,7 +144,7 @@ flowchart LR
 
 ---
 
-## 8. Installation and Setup
+## 6. Installation and Setup
 
 ### Prerequisites
 
@@ -193,7 +180,7 @@ The Java Swing student information form will open.
 
 ---
 
-## 9. Data Storage
+## 7. Data Storage
 
 The application uses local file-based storage instead of an external database.
 
